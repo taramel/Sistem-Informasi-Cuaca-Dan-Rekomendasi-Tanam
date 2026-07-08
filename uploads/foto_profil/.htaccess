@@ -1,0 +1,8 @@
+<FilesMatch "\.(php|php\d|phtml|pl|py|cgi|asp|sh)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
